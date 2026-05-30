@@ -1,0 +1,96 @@
+.hero{
+  position:relative;min-height:720px;display:flex;align-items:center;
+  background:url("/viila.jpg") center/cover no-repeat;overflow:hidden;
+}
+
+.overlay{
+  position:absolute;inset:0;
+  background:linear-gradient(90deg,rgba(4,17,42,.88) 0%,rgba(4,17,42,.65) 35%,rgba(4,17,42,.15) 100%);
+}
+
+.container{
+  position:relative;z-index:2;width:100%;max-width:1320px;
+  margin:auto;padding:0 40px;
+}
+
+.content{max-width:520px;margin-bottom:70px;}
+
+.content h1{
+  color:#fff;font-size:64px;line-height:1.1;
+  font-weight:700;margin-bottom:22px;
+}
+
+.content p{
+  color:rgba(255,255,255,.92);font-size:18px;
+  line-height:1.8;max-width:420px;
+}
+
+.searchWrapper{
+  width:100%;background:#061c44;border-radius:18px;
+  overflow:hidden;box-shadow:0 25px 60px rgba(0,0,0,.35);
+}
+
+.tabs{
+  display:flex;justify-content:center;
+  border-bottom:1px solid rgba(255,255,255,.08);
+}
+
+.tabs button{
+  background:transparent;border:0;color:#fff;
+  padding:18px 42px;cursor:pointer;
+  font-size:14px;transition:.3s;
+}
+
+.active{
+  background:#d8b36a!important;
+  color:#071c43!important;
+  font-weight:600;
+}
+
+.form{
+  padding:22px;display:grid;
+  grid-template-columns:repeat(4,1fr) 220px;
+  gap:16px;
+}
+
+.field{
+  background:#fff;border-radius:12px;
+  padding:14px 16px;
+}
+
+.field label{
+  display:block;font-size:12px;
+  color:#777;margin-bottom:8px;
+}
+
+.field select,
+.field input{
+  width:100%;border:0;outline:0;
+  font-size:14px;background:transparent;
+}
+
+.searchBtn{
+  border:0;border-radius:12px;
+  background:#d8b36a;color:#061c44;
+  font-weight:700;cursor:pointer;font-size:15px;
+}
+
+.searchBtn:hover{transform:translateY(-1px);}
+
+@media(max-width:1024px){
+  .content h1{font-size:48px;}
+  .form{grid-template-columns:repeat(2,1fr);}
+  .searchBtn{height:58px;}
+}
+
+@media(max-width:768px){
+  .hero{min-height:auto;padding:100px 0 60px;}
+  .container{padding:0 20px;}
+  .content{margin-bottom:40px;}
+  .content h1{font-size:38px;}
+  .content p{font-size:15px;}
+  .tabs{flex-wrap:wrap;}
+  .tabs button{flex:1 1 50%;padding:14px;}
+  .form{grid-template-columns:1fr;}
+  .searchBtn{height:55px;}
+}
